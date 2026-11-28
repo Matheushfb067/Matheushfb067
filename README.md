@@ -2,39 +2,9 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=26&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;I+love+code+%26+technology!;Always+learning+something+new+%F0%9F%92%BB" alt="Typing SVG" />
 </p>
 
-<table align="center">
-<tr>
-<td colspan="2">
-
-🔴 🟡 🟢 &nbsp;&nbsp; **henrique@github: ~ — bash**
-
-</td>
-</tr>
-<tr>
-<td>
-
-```console
-henrique@github:~$ whoami
-M. Henrique
-
-henrique@github:~$ cat focus.txt
-Electronics && Systems Development && Software Engineering
-
-henrique@github:~$ echo $STATUS
-Electronics Technician · Software Engineering Student (7th period)
-
-henrique@github:~$ ./load_career.sh
-[██████████████████████████████] ✓ ready for new challenges
-
-henrique@github:~$ █
-```
-
-</td>
-<td align="center">
-  <img src="assets/mh-pixel.svg" alt="Pixel MH logo" width="160" />
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="assets/terminal.svg" alt="Terminal with my information" width="850" />
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mateus-henrique-fb/" target="_blank">
@@ -50,9 +20,9 @@ henrique@github:~$ █
 
 ---
 
-```diff
-+ 01. // about_me() █
-```
+<p align="center">
+  <img src="assets/section-about.svg" alt="01. // about_me()" width="850" />
+</p>
 
 ### 🛠️ Electronics Technician with Emphasis on Systems Development
 ### 💻 Software Engineering Student | 7th Period
@@ -70,9 +40,9 @@ Day to day, I study **front-end** (HTML, CSS, JavaScript and React) and **back-e
 
 ---
 
-```diff
-+ 02. // technologies() █
-```
+<p align="center">
+  <img src="assets/section-technologies.svg" alt="02. // technologies()" width="850" />
+</p>
 
 <h3 align="center">🚀 Technologies I'm Continuously Learning</h3>
 
@@ -106,9 +76,9 @@ Day to day, I study **front-end** (HTML, CSS, JavaScript and React) and **back-e
 
 ---
 
-```diff
-+ 03. // contact() █
-```
+<p align="center">
+  <img src="assets/section-contact.svg" alt="03. // contact()" width="850" />
+</p>
 
 <p align="center">
   Want to chat, collaborate on a project or talk tech? <br/>
