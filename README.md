@@ -1,83 +1,58 @@
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=26&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub!;I+love+code+%26+technology!;Always+learning+something+new+%F0%9F%92%BB" alt="Typing SVG" />
-</p>
+<h2 align="center">Hi 👋 I`m M. Henrique </h2>
+<h3 align="center">🛠️ Technician in Electronics with Emphasis on Systems Development</h3>
+<h3 align="center">💻 Software Engineering Student | 7rd Period</h3>
 
 <p align="center">
-  <img src="assets/terminal.svg" alt="Terminal with my information" width="850" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&duration=3000&pause=1000&color=2F80ED&center=true&vCenter=true&lines=Welcome+to+my+GitHub!;I+love+code+%26+technology!;Always+learning+something+new+%F0%9F%92%BB" />
 </p>
 
-<p align="center">
+---
+
+### <h2 align="center">🚀 Technologies I’m Continuously Learning</h2>
+
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" style="height: 45px; width: 45px; margin: 4px;" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" style="height: 45px; width: 45px; margin: 4px;" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" style="height: 45px; width: 45px; margin: 4px;" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" style="height: 45px; width: 45px; margin: 4px;"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" style="height: 45px; width: 45px; margin: 4px;" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" style="height: 45px; width: 45px; margin: 4px;" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" style="height: 45px; width: 45px; margin: 4px;" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-original.svg" style="height: 45px; width: 45px; margin: 4px;" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" style="height: 52px; width: 52px; margin: 4px;"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" style="height: 45px; width: 45px; margin: 4px;"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" style="height: 45px; width: 45px; margin: 4px;"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" style="height: 45px; width: 45px; margin: 4px;"/>
+</div>
+
+---
+
+#### <h2 align="center">🔧 Other Tools</h2>
+
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" style="height: 45px; width: 45px; margin: 4px;" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" style="height: 45px; width: 45px; margin: 4px;" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" style="height: 45px; width: 45px; margin: 4px;" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" style="height: 45px; width: 45px; margin: 4px;" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" style="height: 45px; width: 45px; margin: 4px;" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gimp/gimp-original.svg" style="height: 45px; width: 45px; margin: 4px;" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/anaconda/anaconda-original.svg" style="height: 45px; width: 45px; margin: 4px;"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/chartjs/chartjs-original.svg" style="height: 45px; width: 45px; margin: 4px;"/>
+
+</div>
+
+---
+
+### <h2 align="center">📲 Connect with me</h2>
+
+<div align="center">
   <a href="https://www.linkedin.com/in/mateus-henrique-fb/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&style=for-the-badge" height="33" alt="LinkedIn" />
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="33" alt="LinkedIn logo" />
   </a>
   <a href="mailto:matheushenrihfg0@gmail.com" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&style=for-the-badge" height="33" alt="Gmail" />
+    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="33" alt="Gmail logo" />
   </a>
-  <a href="https://github.com/Matheushfb067" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=181717&logoColor=white&style=for-the-badge" height="33" alt="GitHub" />
-  </a>
-</p>
-
----
-
-## 01. `// about_me()`
-
-### 🛠️ Electronics Technician with Emphasis on Systems Development
-### 💻 Software Engineering Student | 7th Period
-
-I'm an electronics technician and software engineering student who enjoys working right where **hardware meets software**. My electronics background gave me a solid understanding of how things work under the hood, and today I apply it by building systems, APIs and projects with **Arduino**, **C/C++** and **Python**.
-
-Day to day, I study **front-end** (HTML, CSS, JavaScript and React) and **back-end** (FastAPI, Java and databases like MySQL and PostgreSQL). I also use **Linux** and **Git** in my routine, and I'm always looking to learn something new and take on new challenges in tech.
-
-```diff
-+ Building systems, APIs and software projects
-+ Combining electronics and programming (Arduino, C/C++)
-+ Open to opportunities and collaborations
-- Bugs (I'm working on it)
-```
-
----
-
-## 02. `// technologies()`
-
-<h3 align="center">🚀 Technologies I'm Continuously Learning</h3>
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="45" width="45" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="45" width="45" alt="HTML5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="45" width="45" alt="CSS3" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="45" width="45" alt="React" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="45" width="45" alt="C" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="45" width="45" alt="C++" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="45" width="45" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/lua/lua-original.svg" height="45" width="45" alt="Lua" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" height="52" width="52" alt="Java" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="45" width="45" alt="MySQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" height="45" width="45" alt="FastAPI" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="45" width="45" alt="PostgreSQL" />
 </div>
-
-<h3 align="center">🔧 Other Tools</h3>
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="45" width="45" alt="VS Code" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="45" width="45" alt="IntelliJ" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="45" width="45" alt="Git" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="45" width="45" alt="Linux" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="45" width="45" alt="Arduino" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gimp/gimp-original.svg" height="45" width="45" alt="GIMP" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/anaconda/anaconda-original.svg" height="45" width="45" alt="Anaconda" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/chartjs/chartjs-original.svg" height="45" width="45" alt="Chart.js" />
-</div>
-
----
-
-## 03. `// contact()`
-
-<p align="center">
-  Want to chat, collaborate on a project or talk tech? <br/>
-  Reach out on <a href="https://www.linkedin.com/in/mateus-henrique-fb/">LinkedIn</a> or by <a href="mailto:matheushenrihfg0@gmail.com">email</a>. 🤝
-</p>
 
 ---
 
